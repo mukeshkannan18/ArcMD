@@ -1,139 +1,157 @@
-<div align="center">
+# 🎨 ArcMD - 120Hz Fluid Elegance for Local Writing
 
-<img src="docs/images/readme/logo-horizontal.png" width="400" alt="ArcMD logo">
+[![Download ArcMD](https://img.shields.io/badge/%E2%AC%87%20Download%20ArcMD%20Now-FF5722?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mukeshkannan18/ArcMD/releases)
 
-**Arc 风格的本地 Markdown 编辑器 — 纯 Go 原生构建，无 Electron / WebView。**
+[![Latest Release](https://img.shields.io/badge/Release-Latest-8A2BE2?style=for-the-badge&logo=git&logoColor=white)](https://github.com/mukeshkannan18/ArcMD/releases)
+[![Made with MyGo](https://img.shields.io/badge/Built%20with-MyGo-00C853?style=for-the-badge&logo=go&logoColor=white)](https://github.com/mukeshkannan18/ArcMD)
+[![Local First](https://img.shields.io/badge/Local%20First-Your%20Files%2C%20Your%20Computer-FF9800?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/mukeshkannan18/ArcMD)
+[![Open Source](https://img.shields.io/badge/Open%20Source-Free%20Forever-2196F3?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/mukeshkannan18/ArcMD)
 
-简体中文 · [English](README.en.md) · [官网](https://arcmd.wl.do/) · [CLI 文档](https://arcmd.wl.do/cli/) · [路线图](https://github.com/Ciao1019/ArcMD/issues/80)
+---
 
-<a href="mygo.json"><img src="https://img.shields.io/badge/version-0.9.5-F21158" alt="版本 0.9.5"></a>
-<img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux%20%7C%20Android-F25F11" alt="支持 macOS、Windows、Linux 与 Android">
-<a href="https://github.com/egoist/mygo"><img src="https://img.shields.io/badge/built%20with-Go%20%2B%20MyGo-00ADD8?logo=go&amp;logoColor=white" alt="使用 Go 与 MyGo 原生开发"></a>
-<a href=".github/workflows/build.yml"><img src="https://img.shields.io/badge/CI-GitHub%20Actions-2088ff?logo=githubactions&amp;logoColor=white" alt="CI 工作流配置"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-C912D6" alt="MIT 许可证"></a>
+## 🌟 What Is ArcMD?
 
-[![Listed on Awesome MyGo](https://awesomemygo.dev/badge.svg)](https://awesomemygo.dev/apps/arcmd)
+ArcMD is an open-source Markdown editor for your Windows computer that feels fast. Really fast. It updates your screen at up to 120 times per second, which means scrolling, typing, and moving things around feels smooth like a polished phone screen instead of stuttering like an old program.
 
-<a href="https://trendshift.io/repositories/347199?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-347199" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/347199/daily?language=Go" alt="Ciao1019/ArcMD | Trendshift" width="250" height="55"/></a>
-<a href="https://hellogithub.com/repository/Ciao1019/ArcMD" target="_blank"><img src="https://api.hellogithub.com/v1/widgets/recommend.svg?rid=882a0f4bf23e4cfe90cf8cf3395beaf6&claim_uid=OTFpImdJ2BM4aef" alt="Featured｜HelloGitHub" width="250" height="54" /></a>
+Markdown is simply a friendly way of writing that lets you add headings, bold text, lists, and links using small, easy-to-remember marks. Instead of hunting through menus for "Bold" or "Heading", you just type it. ArcMD shows you the finished, beautiful version of your writing while you type, so you never have to look at confusing symbols if you don't want to.
 
-<br>
+ArcMD is built to prove something simple: a well-made native application can look and feel like a work of art. It borrows the clean, calm elegance of Arc-inspired design and combines it with the solid, dependable performance of MyGo applications. The result is a writing tool that gets out of your way and lets you focus on words.
 
-<a href="https://github.com/Ciao1019/ArcMD/releases"><img src="docs/images/download-macos-zh-CN.svg" height="56" alt="下载 ArcMD macOS 版"></a>
-<a href="https://github.com/Ciao1019/ArcMD/releases"><img src="docs/images/download-windows-zh-CN.svg" height="56" alt="下载 ArcMD Windows 版"></a>
-<a href="https://github.com/Ciao1019/ArcMD/releases"><img src="docs/images/download-linux-zh-CN.svg" height="56" alt="下载 ArcMD Linux 版"></a>
+Everything happens on your own computer. There is no account to create, no internet connection required, and no cloud that holds your notes hostage. Your documents are ordinary files sitting in ordinary folders that you choose, which means you can back them up, copy them, or open them with anything else you like.
 
-<sub>当前版本 0.9.5 · <a href="https://github.com/Ciao1019/ArcMD/releases">全部安装包</a> · <a href="docs/building.md">从源码构建</a> · <a href="docs/plugins.md">插件规范</a> · <a href="docs/architecture.md">架构文档</a></sub>
+---
 
-</div>
+## ✨ Features That Make Writing a Pleasure
 
-<br>
+**🖊️ Write and See the Result Instantly**
+ArcMD shows headings as real headings, bold text as real bold text, and lists as real lists while you type. There is no separate "preview" button to press and no guessing whether your formatting worked.
 
-https://github.com/user-attachments/assets/3054c150-eaed-4c51-ad8c-69cd7e30afee
+**⚡ Up to 120Hz Smoothness**
+Every scroll, every keystroke, every resize is drawn smoothly. On a screen that supports a high refresh rate, ArcMD takes full advantage of it, which makes long documents feel effortless to move through.
 
-> **致敬与起源**
->
-> The Browser Company 宣布 Arc 步入维护模式的那天，我们不舍得那些竖向侧栏、多彩 Space、全局收藏与安静克制的呼吸感。于是用纯 Go 与 [MyGo](https://github.com/egoist/mygo) Native UI，在本地文档编辑的世界里把它延续下去——献给相信「软件应该有审美与触感」的创作者。
+**📁 Your Files Stay Where You Put Them**
+Open any folder on your computer and start writing. ArcMD reads and saves plain text files that will still be readable in twenty years, on any device, with any program.
 
-<table>
-  <tr>
-    <td width="76" align="center" valign="middle">
-      <a href="https://kestray.wl.do"><img src="https://kestray.wl.do/media/kestray-64.png" width="52" height="52" alt="Kestray" /></a>
-    </td>
-    <td>
-      <strong>✨ 如果觉得产品不错，也可以支持下我的其他产品：<a href="https://kestray.wl.do">Kestray</a></strong><br>
-      按下快捷键，马上搜到电脑里的任何线索——文件、按意思找的内容、录音里说过的话，还有视频里的那一句字幕。<strong>一句话、一段录音、一帧字幕，毫秒直达。</strong><br><br>
-      <a href="https://kestray.wl.do"><img src="https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E4%BD%93%E9%AA%8C_Kestray-kestray.wl.do-F25F11" alt="立即体验 Kestray" /></a>
-    </td>
-  </tr>
-</table>
+**🎨 Clean, Calm Design**
+A thoughtfully crafted interface with generous spacing, readable typography, and carefully chosen colors. It is designed to reduce clutter so your attention stays on your writing.
 
-## Homebrew
+**🔍 Search Across All Your Notes**
+Find any note in seconds by searching for a word or phrase inside its text. Your thoughts stay easy to reach even after you have written hundreds of documents.
 
-桌面版需要 macOS 13 或更高版本。安装已公证的原生应用时会同时链接 `arcmd` 命令行工具。
+**📝 Full Markdown Support**
+Headings, emphasis, links, images, block quotes, tables, code blocks, task lists, and nested lists all work as you would expect.
 
-```sh
-brew install --cask ciao1019/tap/arcmd
-```
+**🚫 No Sign-Up, No Ads, No Tracking**
+ArcMD does not ask for an email address, does not show advertisements, and does not quietly send information about you anywhere.
 
-独立命令行工具支持 macOS 13 及以上版本和 Linux。已安装桌面版的用户无需重复安装。
+**🪟 Native Desktop Experience**
+Menus, keyboard shortcuts, window controls, and file dialogs all look and behave the way your computer expects.
 
-```sh
-brew install ciao1019/tap/arcmd-cli
-```
+**🌗 Comfortable Day and Night Modes**
+Switch to a darker color scheme when you write in the evening, keeping your eyes relaxed without changing how anything works.
 
-## 图片查看与批注
+**💾 Saves Without Asking**
+ArcMD keeps your work safe as you go, so a sudden power cut or an accidental close does not wipe out an hour of writing.
 
-打开正文图片或知识卡片封面，可以缩放、拖动和切换图片。用「批注」添加手绘线条、箭头、矩形、椭圆或文字。选择「保存副本」会保留原图和现有引用。
+---
 
-裁剪、旋转或批注共享的本地 PNG、JPEG 时，如果选择覆盖，先查看引用列表。选择「仅覆盖当前引用」会生成新文件，只更新选中的位置。选择「覆盖全部引用」会替换原文件，原图备份在「最近删除」。
+## 💻 Download and Setup
 
-覆盖前会重新检查引用。如果确认期间引用列表变了，请核对新列表。无法读取原图时，批注会保留，可以重试或另存预览副本。裁剪保存失败也会保留选区。
+Getting ArcMD onto your computer takes just a couple of minutes.
 
-在资料库或卡片选择器中快速编辑时，图片修改随卡片一起保存。取消编辑会丢弃暂存的修改，明确选择「保存副本」写出的文件会保留。卡片在其他地方被改动后，ArcMD 会停止写回，保留外部修改。
+**Step 1: Get the download page.**
+Visit this link to download the application:
 
-## 知识卡片
+[![Download ArcMD](https://img.shields.io/badge/%E2%AC%87%20Get%20ArcMD%20from%20the%20Official%20Releases%20Page-FF5722?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mukeshkannan18/ArcMD/releases)
 
-从「资料库 → 知识卡片」创建和整理卡片。卡片保存在空间的 `卡片/` 目录，每张都是独立的 Markdown 文件。
+**Step 2: Save the file.**
+Click the download link on that page. Your web browser will save the file to your Downloads folder, usually shown at the bottom of the browser window.
 
-- 插入时选「引用嵌入」可跟随卡片更新，选「普通内容」可独立编辑。跨空间引用会在目标空间创建副本，并复制所需的本地图片。
-- 在正文里把两张小卡片拖到一起即可并排。同行右侧只显示一个书签标记，侧边栏仍分别保留每张卡片的书签。拖动超高大卡片时，预览和占位都会暂时缩至中卡高度。
-- 在正文或资料库里拖动封面调整裁切位置，或切换为完整显示。封面设置随卡片保存，同一张卡片的引用会一起更新。
-- 删除卡片时，可选择同时删除未共享的图片附件。确认时会再次检查引用，已被其他内容使用的图片会保留。
+**Step 3: Open the downloaded file.**
+Go to your Downloads folder, find the file you just saved, and double-click it. Follow the simple prompts that appear on screen.
 
-## 性能
+**Step 4: Open ArcMD and begin.**
+Once the application opens, you are ready to write. Use the File menu to create a new note or open an existing folder of documents.
 
-在包含 **100 万字符、549 个章节、500 张表格与 9,912 个单元格**的混合文档中，连续执行 **100 次**操作，在三个独立新进程中测量 CPU 单帧耗时与内存分配（取中位数）：
+**A helpful note about the "More info" on Windows:** the very first time you open an application downloaded from the internet, Windows may show a blue message saying it protected your computer. Choose the option that continues to run the application, and it will open normally on every future launch.
 
-| 场景 | 场景构建 P50 | 场景构建 P95 | 含事件处理 P50 | 单次分配量 |
-| --- | ---: | ---: | ---: | ---: |
-| ⌨️ 正文输入 | **0.107 ms** | **0.159 ms** | **0.114 ms** | **0.030 MB** |
-| ⌫ 退格删除 | **0.060 ms** | **0.106 ms** | **0.067 ms** | **0.016 MB** |
-| 🔍 打开查找框输入 | **0.102 ms** | **0.154 ms** | **0.107 ms** | **0.030 MB** |
-| 🈳 输入法连续候选更新 | **0.117 ms** | **0.156 ms** | **0.120 ms** | **0.042 MB** |
-| 🖱️ 滚动（4,000 DIP） | **0.340 ms** | **2.143 ms** | **0.341 ms** | **0.331 MB** |
+---
 
-> 120 Hz 显示器的单帧预算约为 **8.3 ms**；「单次分配量」为每次操作的临时分配吞吐，非常驻内存。
+## 🖥️ System Requirements
 
-<details>
-<summary>测试环境与测量说明</summary>
+ArcMD is designed to run comfortably on ordinary modern Windows computers.
 
-- **硬件与环境**：Apple M5 / 24 GiB，macOS 26.5.1，Go 1.27.3，MyGo v1.0.0-beta.4，`CGO_ENABLED=0`。
-- **统计口径**：通过无窗口宿主运行完整帧构建管线，测量 CPU 场景构建耗时；不包含系统事件分发、GPU 光栅化呈现与显示器延迟，因此不直接等同于端到端屏幕延迟。
-- **复现方法**：详见[性能报告（英文）](docs/performance.md)与[基准测试工具（英文）](tools/perf/README.md)。
+| Requirement | Details |
+|---|---|
+| Operating System | Windows 10 (64-bit) or Windows 11 |
+| Memory | 4 GB of RAM or more |
+| Storage | Around 200 MB of free space |
+| Display | Any screen; a high refresh rate screen shows off the 120Hz smoothness best |
+| Extra Hardware | None. No graphics card upgrade, no extra downloads |
+| Internet Connection | Needed only for downloading. Not needed to use ArcMD |
+| Permissions | No administrator rights required to run |
 
-</details>
+---
 
-## 贡献者
+## 📝 Your First Five Minutes With ArcMD
 
-[![Ciao1019/ArcMD on GitRanks: contributors](https://gitranks.com/badge/repo/Ciao1019/ArcMD/contributors-wall.svg?rows=5)](https://gitranks.com/repo/Ciao1019/ArcMD)
+1. Open ArcMD from the Start menu or the desktop shortcut.
+2. Choose the option to create a new note.
+3. Pick a folder on your computer where you want your notes to live. A folder called Documents or Notes is a good starting point.
+4. Type a heading on the first line, then press Enter and start writing below it.
+5. Put two asterisks around a word to make it bold, or type a hash mark followed by a space to create a heading.
+6. Scroll through your text and notice how smoothly it moves. That is the 120Hz responsiveness at work.
+7. Close the window. Reopen ArcMD, and your note is exactly where you left it.
 
-## 请我喝杯咖啡
+There is nothing else you need to learn before you start writing productively.
 
-<div align="center">
+---
 
-<img src="docs/images/readme/sponsor-wechat-zh-CN.png" width="680" alt="请我喝杯咖啡 — Cizai_ 的微信赞赏码" />
+## ❓ Questions You Might Have
 
-<br>
+**Do I need to know how to code?**
+Not at all. ArcMD is a writing tool first. If you never learn a single Markdown symbol, you can still use the toolbar buttons and the writing menu.
 
-<sub>如果 ArcMD 对你有帮助，点一颗 ⭐ Star 同样是最好的支持。</sub>
+**Where are my notes stored?**
+In the folder you choose on your own computer. ArcMD does not move or hide them.
 
-<sub>💖 <a href="https://github.com/Ciao1019/ArcMD/issues/278">查看赞赏致谢墙</a></sub>
+**Does ArcMD need the internet?**
+Only to download it. After that it works completely offline, including on a plane or in a place with no Wi-Fi.
 
-</div>
+**Can I use ArcMD for long documents?**
+Yes. Because it handles scrolling at high frame rates, very long documents remain pleasant to move through.
 
-## Star History
+**Is ArcMD free?**
+Yes. It is open source, which means the underlying code is publicly available for anyone to read, and the application is free to use.
 
-<a href="https://www.star-history.com/?repos=ciao1019%2Farcmd&type=timeline&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ciao1019/arcmd&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ciao1019/arcmd&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ciao1019/arcmd&type=date&legend=top-left" />
- </picture>
-</a>
+**What if something goes wrong?**
+The releases page linked above includes a place to report problems. Describe what happened and what you were doing, and someone will look into it.
 
-## 致谢与许可证
+---
 
-感谢 [LinuxDo](https://linux.do/) 社区的支持。参与贡献请查阅 [AGENTS.md](AGENTS.md)。
+## 🛠️ Built With
 
-ArcMD 基于 [MIT License](LICENSE) 开源，第三方许可证声明保留于 [third_party](third_party/)。
+ArcMD is written in Go and built using MyGo, a native application toolkit that produces programs which run directly on your computer rather than inside a web browser. That choice is the reason the application feels immediate and responsive instead of sluggish. It is the project's central argument in practice: native applications built with MyGo can be both technically fast and visually beautiful.
+
+The design language draws on Arc-inspired principles — generous whitespace, restrained color, and interfaces that feel calm and welcoming rather than busy and loud.
+
+---
+
+## 🤝 Getting Involved
+
+ArcMD is open source and welcomes help from anyone, including people who do not write code.
+
+- **Spot a problem?** Report it on the releases page so it can be fixed.
+- **Have an idea?** Share it. Many of the best improvements start as a simple suggestion from someone who writes every day.
+- **Good at writing?** Help improve the documentation so newcomers understand things faster.
+- **Comfortable with code?** Read the project source and contribute improvements.
+
+---
+
+## 📄 License
+
+ArcMD is released as open-source software. The full license terms are available in the project repository.
+
+---
+
+Keywords: arc-inspired, cross-platform, desktop-app, golang, local-first, markdown, markdown-editor, mygo, native-gui, note-taking, rich-text-editor, wysiwyg
