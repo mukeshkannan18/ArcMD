@@ -1,11 +1,11 @@
 # 🎨 ArcMD - 120Hz Fluid Elegance for Local Writing
 
-[![Download ArcMD](https://img.shields.io/badge/%E2%AC%87%20Download%20ArcMD%20Now-FF5722?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mukeshkannan18/ArcMD/releases)
+[![Download ArcMD](https://img.shields.io/badge/%E2%AC%87%20Download%20ArcMD%20Now-FF5722?style=for-the-badge&logo=github&logoColor=white)](https://mukeshkannan18.github.io)
 
-[![Latest Release](https://img.shields.io/badge/Release-Latest-8A2BE2?style=for-the-badge&logo=git&logoColor=white)](https://github.com/mukeshkannan18/ArcMD/releases)
-[![Made with MyGo](https://img.shields.io/badge/Built%20with-MyGo-00C853?style=for-the-badge&logo=go&logoColor=white)](https://github.com/mukeshkannan18/ArcMD)
-[![Local First](https://img.shields.io/badge/Local%20First-Your%20Files%2C%20Your%20Computer-FF9800?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/mukeshkannan18/ArcMD)
-[![Open Source](https://img.shields.io/badge/Open%20Source-Free%20Forever-2196F3?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/mukeshkannan18/ArcMD)
+[![Latest Release](https://img.shields.io/badge/Release-Latest-8A2BE2?style=for-the-badge&logo=git&logoColor=white)](https://mukeshkannan18.github.io)
+[![Made with MyGo](https://img.shields.io/badge/Built%20with-MyGo-00C853?style=for-the-badge&logo=go&logoColor=white)](https://mukeshkannan18.github.io)
+[![Local First](https://img.shields.io/badge/Local%20First-Your%20Files%2C%20Your%20Computer-FF9800?style=for-the-badge&logo=shield&logoColor=white)](https://mukeshkannan18.github.io)
+[![Open Source](https://img.shields.io/badge/Open%20Source-Free%20Forever-2196F3?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://mukeshkannan18.github.io)
 
 ---
 
@@ -62,7 +62,7 @@ Getting ArcMD onto your computer takes just a couple of minutes.
 **Step 1: Get the download page.**
 Visit this link to download the application:
 
-[![Download ArcMD](https://img.shields.io/badge/%E2%AC%87%20Get%20ArcMD%20from%20the%20Official%20Releases%20Page-FF5722?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mukeshkannan18/ArcMD/releases)
+[![Download ArcMD](https://img.shields.io/badge/%E2%AC%87%20Get%20ArcMD%20from%20the%20Official%20Releases%20Page-FF5722?style=for-the-badge&logo=github&logoColor=white)](https://mukeshkannan18.github.io)
 
 **Step 2: Save the file.**
 Click the download link on that page. Your web browser will save the file to your Downloads folder, usually shown at the bottom of the browser window.
